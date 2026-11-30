@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Flashintelligence/flash-venture-intelligence",
+  "title": "FLASH Venture Intelligence",
+  "description": "Deterministic startup runway survival, burn deciles, and CAMP x RALT readiness scoring.",
+  "websiteUrl": "https://flash.zone",
+  "repository": {
+    "url": "https://github.com/Flashintelligence/flash-venture-intelligence-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.flash.zone/mcp"
+    }
+  ]
+}

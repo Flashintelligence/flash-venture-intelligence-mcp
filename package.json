@@ -1,0 +1,15 @@
+{
+  "name": "flash-venture-intelligence-mcp",
+  "version": "1.0.0",
+  "description": "FLASH Venture Intelligence MCP client, GitHub Action, and registry manifests for https://api.flash.zone/mcp",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://flash.zone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Flashintelligence/flash-venture-intelligence-mcp.git"
+  },
+  "scripts": {
+    "test": "node test/verify.mjs"
+  }
+}

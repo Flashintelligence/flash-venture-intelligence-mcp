@@ -1,0 +1,24 @@
+name: "FLASH Venture Intelligence Diagnostics"
+author: "FLASH Intelligence"
+description: "Run deterministic startup runway survival, burn-multiple decile, and CAMP x RALT readiness diagnostics via the FLASH MCP server."
+branding:
+  icon: "activity"
+  color: "blue"
+inputs:
+  tool:
+    description: "MCP tool name: simulate_runway_survival, benchmark_burn_decile, or score_company_readiness"
+    required: true
+    default: "benchmark_burn_decile"
+  arguments_json:
+    description: "JSON object of tool arguments matching the FLASH MCP inputSchema"
+    required: true
+  endpoint:
+    description: "Streamable HTTP JSON-RPC 2.0 MCP endpoint URL"
+    required: false
+    default: "https://api.flash.zone/mcp"
+outputs:
+  result-json:
+    description: "Structured JSON output returned by the FLASH Intelligence MCP tool"
+runs:
+  using: "node20"
+  main: "src/action.mjs"
