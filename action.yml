@@ -1,6 +1,6 @@
 name: "FLASH Venture Intelligence Diagnostics"
 author: "FLASH Intelligence"
-description: "Run deterministic startup runway survival, burn-multiple decile, and CAMP x RALT readiness diagnostics via the FLASH MCP server."
+description: 'Run deterministic startup runway survival, burn deciles, and CAMP x RALT readiness diagnostics via FLASH MCP.'
 branding:
   icon: "activity"
   color: "blue"
